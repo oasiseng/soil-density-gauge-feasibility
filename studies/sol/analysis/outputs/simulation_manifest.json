@@ -1,0 +1,21 @@
+{
+  "seed": 20260831,
+  "states_per_family": 600,
+  "soil_families": [
+    "clean_sand",
+    "silty_sand",
+    "sandy_silt",
+    "lean_clay",
+    "fat_clay"
+  ],
+  "frequencies_hz": [
+    100.0,
+    300.0,
+    1000.0,
+    3000.0,
+    10000.0,
+    30000.0,
+    100000.0,
+    200000.0
+  ]
+}

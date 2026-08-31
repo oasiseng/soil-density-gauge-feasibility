@@ -1,0 +1,6 @@
+combined_sigma_percent_rc,automatic_fail_if_estimate_below_percent,automatic_pass_if_estimate_above_percent,inconclusive_band_width_percent_rc
+0.6,93.824,96.176,2.352000000000004
+1.0,93.04,96.96,3.9199999999999875
+1.5,92.06,97.94,5.8799999999999955
+2.0,91.08,98.92,7.840000000000003
+3.0,89.12,100.88,11.759999999999991

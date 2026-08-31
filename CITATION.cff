@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Can a $999 non-nuclear soil density gauge exist? A documented negative result"
+message: "If you use this work, please cite it and link back to the repository."
+type: dataset
+authors:
+  - name: "Contributors to the soil-density-gauge-feasibility repository"
+date-released: 2026-08-31
+abstract: >
+  Two independent feasibility studies of a sub-$1,500 electrical/electromagnetic
+  soil density and moisture gauge for construction compaction acceptance, with
+  reproducible identifiability, calibration-transfer and pass/fail-statistics
+  code, a patent landscape for counsel, an ASTM D7830 gap analysis, and a
+  pre-registered kill experiment. Both studies reject the product as specified;
+  they differ on whether a hybrid heat-pulse/impact experiment is warranted.
+keywords:
+  - soil compaction
+  - density gauge
+  - impedance spectroscopy
+  - identifiability
+  - ASTM D7830
+  - negative result
+license: MIT

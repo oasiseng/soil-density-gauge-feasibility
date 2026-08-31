@@ -1,0 +1,5 @@
+route,contributor,input_one_sigma,sensitivity_kgm3_per_input_unit,density_sigma_kgm3,density_sigma_pcf,variance_share_percent
+thermal heat-capacity inversion,volumetric heat capacity C,43820.91359999999,0.00125,54.77614199999999,3.4195628345960047,27.515055916914964
+thermal heat-capacity inversion,volumetric water theta,0.01,-5215.595,52.155950000000004,3.2559895916555703,24.9456737946
+thermal heat-capacity inversion,solid heat capacity c_s,32.0,-2.25,72.0,4.4948131632,47.53927028848503
+thermal heat-capacity inversion,COMBINED RSS,,,104.4254224449519,6.519066158031813,100.0
