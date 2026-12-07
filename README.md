@@ -45,6 +45,8 @@ studies/
                              calibration-transfer, electronics Monte Carlo, pass/fail statistics), 4 sourced research memos
   sol/                     ← study 2: 13 docs, Python analysis (synthetic EM/thermal/impact forward model, leave-one-soil-out,
                              degeneracy, uncertainty budgets, acceptance risk), unit tests, source register
+  fable2/                  ← study 3 (2026-12-07): verdict C — measure relative compaction as a length ratio in a drive tube
+                             that doubles as the Proctor mold; Monte Carlo, decision rates, bench-test gates
 ```
 
 Each study is preserved as delivered (only caches and copyrighted source PDFs removed). They were produced independently from the same brief on the same day by two different AI-assisted sessions, each doing its own literature, patent and market research, then reviewed and corrected against their own outputs. Read them as two expert opinions, not as ground truth; every claim is labelled FACT (sourced), INFERENCE, ASSUMPTION or UNKNOWN.
@@ -62,6 +64,8 @@ cd studies/sol/analysis && pip install -r requirements.txt && python run_all.py 
 ## If you want to continue this
 
 Read `OPEN_QUESTIONS.md`. The cheapest decisive next step is a 3-soil, ~46–81-specimen mold experiment with an AD5940 evaluation board, a NanoVNA, a dual-needle heat-pulse fixture, thermistors and a drive-cylinder/oven ground truth. Pre-registered kill thresholds are written down. If you run it, please add your data under `data/` following the schema, whatever the result — a second negative result is as valuable as a positive one.
+
+**Update 2026-12-07.** A third study, `studies/fable2`, proposes a non-electrical route that needs no soil calibration: a drive tube reused as the compaction mold, so relative compaction is the ratio of two lengths. It is modelled, not measured; its ≈ $150 bench test is the cheapest experiment in the repository. See `SYNTHESIS.md` §5.
 
 ## What this is not
 

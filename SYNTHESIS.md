@@ -102,3 +102,21 @@ The impact channel: Sol's synthetic model gives EM + impact a project-specific R
 2. If you must spend money, spend ≤ $750 on the merged experiment in `OPEN_QUESTIONS.md`, with the stop rules written down first. It answers the thermal-channel question (Sol's B) and the relative-mode and moisture-only questions (Fable's pivots) at the same time.
 3. The honest products in this space are: a **relative compaction meter** for contractors; a **direct mass–volume–moisture** kit with an electrical moisture probe and a *non-optical* volume method; and a **modulus + moisture** handheld aligned with where agency specifications are moving. Each is a different company from the one in the brief.
 4. Resolve EDG LLC US 11,041,796 (fee status → file wrapper → invalidity or licence) before any of the electrical routes; obtain Troxler US 8,984,946 claim 11 verbatim before fusing temperature or impact with EM.
+
+---
+
+## 5. Addendum 2026-12-07 — a third study (`studies/fable2`)
+
+`studies/fable2` accepts §1 in full (no cheap indirect sensor reads ρ_d without soil-specific calibration) and changes the question instead: the acceptance quantity is a *ratio* of two densities of the same soil, and a ratio can be measured without knowing either density.
+
+- **Method.** Drive a 4.000 in. tube, read the in-place column length H; recompact the same soil in the same tube at Proctor energy across a few measured water steps; RC = h_min / H. Mass, water content, Gs, mineralogy, pore EC and temperature cancel. FACT anchors: Ontario's constant-dry-weight test (1968) and Vermont's 1981 evaluation (127 side-by-side tests, SD 1.2–1.7 % vs Proctor-based RC; paired Proctors SD 1.8 %); ASTM D5080 / Hong Kong GEO 373 (271 pairs, mean +0.32 %, SD 2.22 %).
+- **Modelled performance (ASSUMPTION-driven, unmeasured).** Central RMSE 1.3 % RC per test (≈ 1.6 pcf-eq.), 0.9 % for the mean of three; bias negative (conservative). At a 95 % spec, three tests averaged: 4 % false pass / 15 % false fail, vs 13–20 % / 7–12 % for a gauge divided by a best-case-to-typical lab Proctor. Main unsafe mode: under-delivered hammer energy (15 % low → 12 % false pass).
+- **Scope limits.** D2937 soil limits (no gravel, organics, very hard or non-retaining soils); reuse of compacted soil is contrary to D698, so this is not a D698 test; clean fine sand (core retention) is the first UNKNOWN.
+- **Relation to the earlier pivots.** It is a sharper form of Fable's P2 / Sol's direct mass–volume route: the volume-measurement bottleneck that dominated those budgets (94 % of variance in Sol's) is removed by making the hole volume and the mold volume the same cross-section.
+
+| | Fable | Sol | Fable2 |
+|---|---|---|---|
+| Verdict | D | B | C (pivot: direct ratio), bench test first |
+| What it measures | electrical observables | EM + thermal + impact | h / H in one tube |
+| Soil calibration needed | yes (fatal) | yes | none |
+| Next spend | ≤ $750 kill experiment | ≈ $470 hybrid experiment | ≈ $150, 1–2 days, `studies/fable2/README.md` §9 |
